@@ -4,7 +4,7 @@ Actividad guiada **#4 · Consumo de una API local desde Flutter**
 Desarrollo de Aplicaciones Moviles  · UTNG · Prof. Anastacio Rodríguez García
 
 **Autor(es):** _Ramirez Lopez Maria Yazmin_
-**Grupo:** _GTID241_
+**Grupo:** _GTID241
 **Fecha:** 6 de noviembre de 2026
 
 ---
