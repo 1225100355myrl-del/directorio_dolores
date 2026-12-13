@@ -1,7 +1,7 @@
 # Directorio Dolorense
 
 Actividad guiada **#4 · Consumo de una API local desde Flutter**
-Desarrollo Móvil Integral · UTNG · Prof. Anastacio Rodríguez García
+Desarrollo de Aplicaciones Moviles  · UTNG · Prof. Anastacio Rodríguez García
 
 **Autor(es):** _Ramirez Lopez Maria Yazmin_
 **Grupo:** _GTID241_
@@ -11,7 +11,7 @@ Desarrollo Móvil Integral · UTNG · Prof. Anastacio Rodríguez García
 
 ## Descripción
 
-Directorio de negocios de Dolores Hidalgo. Una API REST local hecha con Node.js guarda la lista de negocios, y una app Flutter la consulta, agrega negocios, marca favoritos y elimina. Todo se desarrolló con **TDD** (pruebas primero) usando `MockClient`, así que las pruebas no dependen de red ni de servidor.
+Directorio de negocios de Dolores Hidalgo. Una API REST local hecha con Node.js guarda la lista de negocios, y una app Flutter la consulta, agrega negocios, marca favoritos y elimina. Todo se desarrolló con **TDD** 
 
 ## Estructura del proyecto
 
@@ -35,11 +35,7 @@ directorio_dolores/
   
 ```
 
-## Requisitos
 
-- Flutter instalado (`flutter doctor` sin errores graves)
-- Node.js 18 o superior (`node --version`)
-- Emulador Android, o celular en la misma red Wi-Fi que la computadora
 
 ## Cómo ejecutarlo
 
