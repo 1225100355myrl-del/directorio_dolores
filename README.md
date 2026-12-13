@@ -76,49 +76,49 @@ flutter run --dart-define=API_URL=http://TU-IP:3000
 
 Servidor encendido en la terminal.
 
-![API encendida](captura --> 01_api.png)
+![API encendida](captura/01_api.png)
 
 ### 2. Pruebas pasando (TDD)
 
 `flutter test` con las 19 pruebas del modelo, el cliente HTTP y el ViewModel.
 
-![Pruebas](captura --> 02_tests.png)
+![Pruebas](captura/02_tests.png)
 
 ### 3. Estado "listo": lista de negocios
 
 La app consume `GET /negocios` y muestra los negocios.
 
-![Lista](captura --> 03_lista.png)
+![Lista](captura/03_lista.png)
 
 ### 4. Agregar un negocio (POST)
 
-![Agregar](capturas --> 04_agregar.png)
+![Agregar](captura/04_agregar.png)
 
 ### 5. Marcar favorito (PUT)
 
-![Favorito](capturas --> 05_favorito.png)
+![Favorito](captura/05_favorito.png)
 
 ### 6. Eliminar un negocio (DELETE)
 
-![Eliminar](capturas --> 06_eliminar.png)
+![Eliminar](captura/06_eliminar.png)
 
 ### 7. Estado de error sin conexión
 
 Con la API apagada, la app muestra un mensaje claro y el botón **Reintentar**.
 
-![Error](capturas --> 07_error.png)
+![Error](captura/07_error.png)
 
 ### 8. Recuperación
 
 Con la API encendida otra vez, al pulsar **Reintentar** la lista regresa.
 
-![Recuperación](capturas --> 08_recuperacion.png)
+![Recuperación](captura/08_recuperacion.png)
 
 ### 9. Registro de peticiones en el servidor
 
 La terminal de la API muestra cada petición `GET`, `POST`, `PUT` y `DELETE` que envía la app.
 
-![Peticiones](capturas --> 09_peticiones.png)
+![Peticiones](captura/09_peticiones.png)
 
 ---
 
