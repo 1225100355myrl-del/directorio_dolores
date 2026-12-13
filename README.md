@@ -82,7 +82,7 @@ Servidor encendido en la terminal.
 
 `flutter test` con las 19 pruebas del modelo, el cliente HTTP y el ViewModel.
 
-![Pruebas](captura/02_tests.png)
+![Pruebas](captura/02_test.png)
 
 ### 3. Estado "listo": lista de negocios
 
